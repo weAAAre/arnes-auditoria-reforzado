@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hallazgos de una auditoría de accesibilidad",
+  "type": "object",
+  "required": ["web", "url", "fecha", "hallazgos"],
+  "properties": {
+    "web": { "type": "string" },
+    "url": { "type": "string" },
+    "fecha": { "type": "string", "description": "AAAA-MM-DD" },
+    "hallazgos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "pagina", "elemento", "que_pasa", "como_se_reproduce", "criterio_wcag", "metodo", "evidencia", "estado"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^H-[0-9]{3}$" },
+          "pagina": { "type": "string" },
+          "elemento": { "type": "string", "description": "Selector CSS o descripción que permita encontrarlo" },
+          "que_pasa": { "type": "string" },
+          "como_se_reproduce": { "type": "string" },
+          "criterio_wcag": { "type": "string", "pattern": "^[1-4]\\.[0-9]+\\.[0-9]+ ", "description": "WCAG 2.2, por ejemplo «2.4.7 Foco visible»" },
+          "metodo": { "enum": ["axe", "teclado", "lector", "visual"] },
+          "evidencia": { "type": "array", "items": { "type": "string" }, "description": "Rutas relativas a la carpeta de este archivo" },
+          "estado": { "enum": ["candidato", "confirmado", "falso", "necesita-persona"] },
+          "nota_revision": { "type": "string" }
+        }
+      }
+    }
+  }
+}

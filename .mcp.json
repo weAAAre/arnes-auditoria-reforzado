@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lector-virtual": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "--@weaaare:registry=https://registry.npmjs.org",
+        "@weaaare/mcp-virtual-screen-reader-auditor@0.1.1"
+      ]
+    }
+  }
+}

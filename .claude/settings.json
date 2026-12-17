@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx agent-browser:*)",
+      "Bash(npm run validar:*)",
+      "Bash(npm run lector:*)",
+      "Bash(node scripts/validar-hallazgos.mjs:*)",
+      "Bash(node scripts/lector-virtual.mjs:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)"
+    ],
+    "deny": [
+      "Bash(git push:*)",
+      "Bash(rm -rf:*)",
+      "Bash(sudo:*)",
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PROJECT_DIR}/.claude/hooks/validar-al-cerrar.mjs\""
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+- StaticText "Vuelos a Canarias desde 39 € · Hasta el 15 de noviembre"
+- link "Empresas" [ref=e1]
+- link "Agencias" [ref=e2]
+- link "Ayuda" [ref=e3]
+- link "ES · €" [ref=e4]
+- link "alisio" [ref=e19]
+- list
+  - listitem [level=1]
+    - link "Vuelos" [ref=e34]
+  - listitem [level=1]
+    - link "Destinos" [ref=e35]
+  - listitem [level=1]
+    - link "Ofertas" [ref=e36]
+  - listitem [level=1]
+    - link "Check-in" [ref=e37]
+  - listitem [level=1]
+    - link "Mis reservas" [ref=e38]
+  - listitem [level=1]
+    - link "Club Alisio" [ref=e39]
+- link "Mi cuenta" [ref=e20]
+- generic
+  - heading "Tu próxima isla empieza aquí" [level=1, ref=e25]
+  - paragraph
+    - StaticText "Vuelos directos a Canarias, Lisboa, Roma y más de 40 destinos desde Madrid, Barcelona y Valencia."
+  - form
+    - group "Tipo de viaje"
+      - Legend
+        - StaticText "Tipo de viaje"
+      - radio "Ida y vuelta" [checked=true, ref=e45]
+      - radio "Solo ida" [checked=false, ref=e46]
+    - generic
+      - LabelText
+        - StaticText "ORIGEN"
+      - textbox "ORIGEN" [ref=e47]
+    - generic
+      - LabelText
+        - StaticText "DESTINO"
+      - textbox "DESTINO" [ref=e48]
+    - generic
+      - LabelText
+        - StaticText "IDA"
+      - Date "IDA": 2026-12-31
+        - generic
+          - spinbutton "Día Día" [ref=e56]: 31
+            - StaticText "31"
+          - StaticText "/"
+          - spinbutton "Mes Mes" [ref=e57]: 12
+            - StaticText "12"
+          - StaticText "/"
+          - spinbutton "Año Año" [ref=e58]: 2026
+            - StaticText "2026"
+        - button "Mostrar selector de fecha Mostrar selector de fecha" [ref=e50]
+    - generic
+      - LabelText
+        - StaticText "VUELTA"
+      - Date "VUELTA": 2027-01-07
+        - generic
+          - spinbutton "Día Día" [ref=e59]: 7
+            - StaticText "07"
+          - StaticText "/"
+          - spinbutton "Mes Mes" [ref=e60]: 1
+            - StaticText "01"
+          - StaticText "/"
+          - spinbutton "Año Año" [ref=e61]: 2027
+            - StaticText "2027"
+        - button "Mostrar selector de fecha Mostrar selector de fecha" [ref=e51]
+    - generic
+      - LabelText
+        - StaticText "PASAJEROS"
+      - combobox "PASAJEROS" [expanded=false, ref=e49]: 1 adulto
+        - MenuListPopup
+          - option "1 adulto" [selected, ref=e52]
+          - option "2 adultos" [ref=e53]
+          - option "3 adultos" [ref=e54]
+          - option "2 adultos, 2 niños" [ref=e55]
+    - button "Buscar vuelos" [ref=e40]
+    - paragraph
+- heading "Ofertas para este otoño" [level=2, ref=e5]
+- paragraph
+  - StaticText "Precios por trayecto, tasas incluidas, para viajar entre noviembre y marzo."
+- link "Lanzarote Desde Madrid · directo 2 h 45 min desde 39 €" [ref=e6]
+  - heading "Lanzarote" [level=3, ref=e21]
+  - StaticText "Desde Madrid · directo 2 h 45 min"
+  - generic
+    - StaticText "desde "
+    - strong
+      - StaticText "39 €"
+- link "Lisboa Desde Madrid · directo 1 h 20 min desde 45 €" [ref=e7]
+  - heading "Lisboa" [level=3, ref=e22]
+  - StaticText "Desde Madrid · directo 1 h 20 min"
+  - generic
+    - StaticText "desde "
+    - strong
+      - StaticText "45 €"
+- link "Roma Desde Barcelona · directo 1 h 55 min desde 52 €" [ref=e8]
+  - heading "Roma" [level=3, ref=e23]
+  - StaticText "Desde Barcelona · directo 1 h 55 min"
+  - generic
+    - StaticText "desde "
+    - strong
+      - StaticText "52 €"
+- link "Tenerife Desde Valencia · directo 3 h 05 min desde 49 €" [ref=e9]
+  - heading "Tenerife" [level=3, ref=e24]
+  - StaticText "Desde Valencia · directo 3 h 05 min"
+  - generic
+    - StaticText "desde "
+    - strong
+      - StaticText "49 €"
+- heading "Volar con Alisio" [level=2, ref=e10]
+- paragraph
+  - StaticText "Lo que incluye cada billete, sin letra pequeña."
+- heading "Equipaje de mano gratis" [level=3, ref=e11]
+- paragraph
+  - StaticText "Una mochila bajo el asiento en todas las tarifas, también en la Básica."
+- heading "Cambios flexibles" [level=3, ref=e12]
+- paragraph
+  - StaticText "Cambia la fecha hasta 24 horas antes con las tarifas Classic y Plus."
+- heading "Descuento de residente" [level=3, ref=e13]
+- paragraph
+  - StaticText "Aplicamos el 75 % de residente canario y balear en el momento."
+- heading "Club Alisio" [level=2, ref=e14]
+- paragraph
+  - StaticText "Acumula millas en cada vuelo, embarca antes y canjéalas por billetes a cualquier destino de nuestra red. Unirse es gratis."
+- link "Hazte socio" [ref=e15]
+- StaticText "Alisio"
+- list
+  - listitem [level=1]
+    - link "Quiénes somos" [ref=e26]
+  - listitem [level=1]
+    - link "Nuestra flota" [ref=e27]
+  - listitem [level=1]
+    - link "Sala de prensa" [ref=e28]
+  - listitem [level=1]
+    - link "Trabaja con nosotros" [ref=e29]
+- StaticText "Tu viaje"
+- list
+  - listitem [level=1]
+    - link "Equipaje" [ref=e30]
+  - listitem [level=1]
+    - link "Check-in online" [ref=e31]
+  - listitem [level=1]
+    - link "Estado de los vuelos" [ref=e32]
+  - listitem [level=1]
+    - link "Residentes y familia numerosa" [ref=e33]
+- generic
+  - StaticText "Ayuda"
+  - list
+    - listitem [level=1]
+      - link "Centro de ayuda" [ref=e41]
+    - listitem [level=1]
+      - link "Reclamaciones" [ref=e42]
+    - listitem [level=1]
+      - link "Asistencia especial" [ref=e43]
+    - listitem [level=1]
+      - link "Contacto: 910 000 000" [ref=e44]
+- StaticText "Descarga la app"
+- paragraph
+  - StaticText "Tus tarjetas de embarque siempre a mano y avisos de puerta en tiempo real."
+- StaticText "© 2026 Alisio Líneas Aéreas, S.A. · alisio.example"
+- link "Aviso legal" [ref=e16]
+- StaticText " · "
+- link "Privacidad" [ref=e17]
+- StaticText " · "
+- link "Cookies" [ref=e18]

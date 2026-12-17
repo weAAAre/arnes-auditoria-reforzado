@@ -1,0 +1,15 @@
+{
+  "name": "arnes-auditoria-reforzado",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Arnés reforzado para auditar accesibilidad con Claude Code y agent-browser",
+  "scripts": {
+    "validar": "node scripts/validar-hallazgos.mjs",
+    "lector": "node scripts/lector-virtual.mjs"
+  },
+  "devDependencies": {
+    "@guidepup/virtual-screen-reader": "0.33.0",
+    "agent-browser": "0.34.0"
+  }
+}

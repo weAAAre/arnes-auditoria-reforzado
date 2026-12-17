@@ -1,0 +1,40 @@
+{
+  "web": "Alisio",
+  "url": "https://retos.weaaare.com/alisio/",
+  "fecha": "2026-12-17",
+  "hallazgos": [
+    {
+      "id": "H-001",
+      "pagina": "Portada",
+      "elemento": "html (la página entera; axe señala 10 bloques fuera de regiones, el primero «.barra-util»)",
+      "que_pasa": "La página no tiene región principal (main). Un lector de pantalla no puede saltar directamente al contenido. axe lo clasifica como buena práctica (reglas «landmark-one-main» y «region»); el revisor debe decidir si lo acepta bajo este criterio.",
+      "como_se_reproduce": "Abrir la portada y ejecutar: npx agent-browser a11y --json. Mirar «violations». Comprobar también con: eval 'document.querySelectorAll(\"main,[role=main]\").length' (devuelve 0).",
+      "criterio_wcag": "1.3.1 Información y relaciones",
+      "metodo": "axe",
+      "evidencia": ["axe-portada.json", "evidencia/H-001-sin-main.png"],
+      "estado": "candidato"
+    },
+    {
+      "id": "H-002",
+      "pagina": "Portada",
+      "elemento": "Primer elemento que recibe el foco: enlace «Empresas» de la barra superior",
+      "que_pasa": "No hay enlace para saltar al contenido. Con teclado hay que pasar por la barra superior y el menú antes de llegar al buscador, en cada página.",
+      "como_se_reproduce": "Abrir la portada y pulsar Tab una vez. Observado: el foco va a «Empresas». Esperado: un enlace «Saltar al contenido» u otra forma de saltar los bloques repetidos.",
+      "criterio_wcag": "2.4.1 Evitar bloques",
+      "metodo": "teclado",
+      "evidencia": ["teclado-portada.md", "evidencia/H-002-primer-tab.png"],
+      "estado": "candidato"
+    },
+    {
+      "id": "H-003",
+      "pagina": "Portada",
+      "elemento": "Enlace «Destinos» del menú principal",
+      "que_pasa": "Al llegar con Tab a «Destinos» se abre solo un panel con destinos, y los siguientes Tab entran en ese panel (Lanzarote, Tenerife…) antes de seguir con el resto del menú. El enlace no indica que tiene un panel (sin aria-expanded). Hay que decidir si esto es un cambio de contexto.",
+      "como_se_reproduce": "Abrir la portada y pulsar Tab 7 veces: el foco está en «Destinos» y aparece el panel. Pulsar Tab otra vez: el foco va a «Lanzarote». Esperado: que el panel se abra con Enter o Espacio, o que el enlace avise de que despliega algo.",
+      "criterio_wcag": "3.2.1 Al recibir el foco",
+      "metodo": "teclado",
+      "evidencia": ["teclado-portada.md", "evidencia/H-003-menu-al-foco.png"],
+      "estado": "candidato"
+    }
+  ]
+}
